@@ -1,8 +1,8 @@
 {
-  "versionCode": 10004,
-  "versionName": "10.0.4",
-  "apkUrl": "https://raw.githubusercontent.com/reily666/TrailCoach-Updates/main/android/TrailCoach-10.0.4.apk",
-  "sha256": "f0703e269ec091920b6cccd857d4ffcad820781d8d1743a589e5b2d1c7d2ed47",
+  "versionCode": 10005,
+  "versionName": "10.0.5",
+  "apkUrl": "https://raw.githubusercontent.com/reily666/TrailCoach-Updates/main/android/TrailCoach-10.0.5.apk",
+  "sha256": "d8557ab5dda17e045479d67555ef7a48f088040f93647b0ad2aff7f0cce69007",
   "certSha256": "24e156d923e872bc54bff12bee8db292e9d5b1dbc4d33df58883d5b6d4136295",
-  "notes": "界面改为底部五分页：今日（课程/恢复/同步入口）、排课（训练周期/未来两周班表）、记录（16周综合体能考核）、佳明（API配置/立即读取/昨日详情）、我的（提醒/检查更新）。默认打开今日并记住上次标签；排课、佳明只读同步与数据不变。"
+  "notes": "佳明历史基线校准排课：同步近14天活动标题与力量组次识别最近练的肌群（识别不了不推断、本机记录优先），主项起始重量按最近实际成绩动态校准；记录页新增训练历史、主项基准与TSAC-F对照卡。佳明仍只读，不写日历。"
 }
