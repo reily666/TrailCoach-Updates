@@ -1,8 +1,8 @@
 {
-  "versionCode": 10003,
-  "versionName": "10.0.3",
-  "apkUrl": "https://raw.githubusercontent.com/reily666/TrailCoach-Updates/main/android/TrailCoach-10.0.3.apk",
-  "sha256": "63a0735c86d19d41e066e800612a0b7450495e6fc722b187f2b19ade15f0cf41",
+  "versionCode": 10004,
+  "versionName": "10.0.4",
+  "apkUrl": "https://raw.githubusercontent.com/reily666/TrailCoach-Updates/main/android/TrailCoach-10.0.4.apk",
+  "sha256": "f0703e269ec091920b6cccd857d4ffcad820781d8d1743a589e5b2d1c7d2ed47",
   "certSha256": "24e156d923e872bc54bff12bee8db292e9d5b1dbc4d33df58883d5b6d4136295",
-  "notes": "排课改为推/拉/腿滚动三分化（P1推/P2拉/P3腿臀）：已完成记录驱动轮转、跳过顺延不跳肌群、连续力量≤3天、负重不与腿日相邻，倒班与恢复保护不变；旧五分化记录与主项重量保留并按肌群映射下一课。"
+  "notes": "界面改为底部五分页：今日（课程/恢复/同步入口）、排课（训练周期/未来两周班表）、记录（16周综合体能考核）、佳明（API配置/立即读取/昨日详情）、我的（提醒/检查更新）。默认打开今日并记住上次标签；排课、佳明只读同步与数据不变。"
 }
