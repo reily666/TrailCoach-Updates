@@ -1,8 +1,8 @@
 {
-  "versionCode": 10002,
-  "versionName": "10.0.2",
-  "apkUrl": "https://raw.githubusercontent.com/reily666/TrailCoach-Updates/main/android/TrailCoach-10.0.2.apk",
-  "sha256": "42aaf975db65cbf48a07c761e3a292b9debc3182c67606f552ada2c4b16a4be3",
+  "versionCode": 10003,
+  "versionName": "10.0.3",
+  "apkUrl": "https://raw.githubusercontent.com/reily666/TrailCoach-Updates/main/android/TrailCoach-10.0.3.apk",
+  "sha256": "63a0735c86d19d41e066e800612a0b7450495e6fc722b187f2b19ade15f0cf41",
   "certSha256": "24e156d923e872bc54bff12bee8db292e9d5b1dbc4d33df58883d5b6d4136295",
-  "notes": "佳明密钥验证容错修复（睡眠嵌套结构/未同步不误判）；新增应用内直接升级（检查→下载→校验→系统确认安装）。手动覆盖安装 10.0 后，之后版本可在应用内升级。"
+  "notes": "排课改为推/拉/腿滚动三分化（P1推/P2拉/P3腿臀）：已完成记录驱动轮转、跳过顺延不跳肌群、连续力量≤3天、负重不与腿日相邻，倒班与恢复保护不变；旧五分化记录与主项重量保留并按肌群映射下一课。"
 }
